@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Despertar Emocional | Grupo de Terapia</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        terapia: {
+                            brown: {
+                                dark: '#4A3B2C',
+                                DEFAULT: '#7C6346',
+                                light: '#A88D6D',
+                            },
+                            beige: {
+                                dark: '#D9C8B4',
+                                DEFAULT: '#EFE7DB',
+                                light: '#F8F4EE',
+                            },
+                            gold: '#D4AF37',
+                            white: '#FFFFFF'
+                        },
+                        whatsapp: '#128C7E'
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Inter"', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-in': 'fadeInUp 0.8s ease-out forwards',
+                    },
+                    keyframes: {
+                        fadeInUp: {
+                            '0%': { opacity: '0', transform: 'translateY(15px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Configuração do ícone da aba do navegador (Favicon) -->
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body class="bg-terapia-beige-light text-terapia-brown-dark font-sans antialiased overflow-x-hidden selection:bg-terapia-brown-light selection:text-white">
+
+    <!-- Barra de Cabeçalho com Menu -->
+    <nav class="sticky top-0 z-50 w-full min-h-[3.5rem] bg-terapia-brown-dark border-b border-terapia-gold shadow-sm py-2 md:py-0">
+        <div class="max-w-7xl mx-auto px-2 md:px-4 h-full flex flex-row items-center justify-between">
+            
+            <!-- Logo na Esquerda -->
+            <a href="#" class="h-8 md:h-12 py-0.5 flex-shrink-0 hover:opacity-80 transition-opacity duration-300 mr-1 sm:mr-4">
+                <img src="logo.png" alt="Logo Despertar Emocional" class="h-full w-auto object-contain">
+            </a>
+
+            <!-- 4 Botões na Direita -->
+            <div class="flex flex-1 justify-end items-center gap-1.5 sm:gap-4 lg:gap-8">
+                <a href="#quem-somos" class="text-white/90 hover:text-terapia-gold text-[7.5px] sm:text-[10px] lg:text-xs uppercase tracking-widest transition-colors text-center leading-tight w-[45px] sm:w-auto">Quem Somos</a>
+                <a href="#nosso-espaco" class="text-white/90 hover:text-terapia-gold text-[7.5px] sm:text-[10px] lg:text-xs uppercase tracking-widest transition-colors text-center leading-tight w-[45px] sm:w-auto">Nosso Espaço</a>
+                <a href="#ferramentas" class="text-white/90 hover:text-terapia-gold text-[7.5px] sm:text-[10px] lg:text-xs uppercase tracking-widest transition-colors text-center leading-tight w-[60px] sm:w-auto">Ferramentas Emocionais</a>
+                <a href="#whatsapp" class="text-white/90 hover:text-terapia-gold text-[7.5px] sm:text-[10px] lg:text-xs uppercase tracking-widest transition-colors text-center leading-tight w-[55px] sm:w-auto">Quero Participar</a>
+            </div>
+
+        </div>
+    </nav>
+
+    <header class="relative pt-8 md:pt-10 pb-16 md:pb-24 px-5 sm:px-12 lg:px-24 overflow-hidden flex flex-col items-center">
+        
+        <!-- Fundo com gradiente suave -->
+        <div class="absolute inset-0 bg-gradient-to-b from-terapia-beige-DEFAULT/40 via-transparent to-transparent -z-10"></div>
+
+        <!-- ESPAÇO PARA A LOGO (Centralizada e Próxima) -->
+        <div class="w-full max-w-5xl mx-auto flex justify-center mb-0">
+            <img src="logo.png" alt="Logo Despertar Emocional" class="h-24 md:h-36 lg:h-40 w-auto object-contain">
+        </div>
+
+        <div class="max-w-5xl w-full text-center z-10 flex flex-col items-center mt-1 animate-fade-in">
+            
+            <!-- Tag de introdução -->
+            <div class="inline-flex items-center px-4 md:px-5 py-2 rounded-full bg-white border border-terapia-brown-light/30 shadow-sm mb-8 md:mb-10">
+                <span class="text-terapia-brown-dark/80 font-semibold tracking-wider uppercase text-[10px] md:text-xs">
+                    Seu novo espaço de acolhimento
+                </span>
+            </div>
+
+            <!-- Título Principal com o layout editorial (esquerda / direita) -->
+            <div class="w-full max-w-3xl mx-auto mb-8 md:mb-10 relative">
+                <h1 class="text-6xl sm:text-7xl md:text-8xl lg:text-[6.5rem] font-serif font-medium leading-[0.9] tracking-tight flex flex-col w-full relative z-10 px-4">
+                    <span class="text-left text-terapia-brown-dark">Despertar</span>
+                    <span class="text-right text-terapia-brown">Emocional</span>
+                </h1>
+            </div>
+            
+            <!-- Subtítulo -->
+            <p class="text-[15px] sm:text-lg md:text-xl lg:text-[22px] text-terapia-brown-dark/90 mb-6 leading-relaxed font-light w-full max-w-4xl mx-auto px-2 text-center">
+                Um espaço seguro para <strong class="font-semibold text-terapia-brown-dark">cuidar</strong> de você, seu <strong class="font-semibold text-terapia-brown-dark">emocional</strong> e sua <strong class="font-semibold text-terapia-brown-dark">saúde mental.</strong>
+            </p>
+            
+            <!-- Botão -->
+            <a href="#whatsapp" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#128C7E] hover:bg-[#075E54] text-white px-8 md:px-10 py-4 rounded-full font-semibold text-base md:text-lg transform hover:-translate-y-1 transition-all shadow-lg hover:shadow-[#128C7E]/50 mb-6">
+                <i class="ph-fill ph-whatsapp-logo text-2xl md:text-3xl"></i>
+                Quero Entrar no Grupo
+            </a>
+        </div>
+    </header>
+
+    <!-- Adicionado o ID quem-somos para o link do topo funcionar -->
+    <section id="quem-somos" class="py-16 md:py-24 px-5 sm:px-12 lg:px-24 bg-white border-y border-terapia-brown-light/10">
+        <div class="max-w-7xl mx-auto">
+            
+            <!-- Título da Seção -->
+            <div class="text-center mb-12 md:mb-16">
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-serif text-terapia-brown-dark font-medium leading-tight">
+                    Quem Somos
+                </h2>
+                <div class="w-16 md:w-24 h-1 bg-terapia-brown-light/50 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Bloco Amanda Honório (Agora em primeiro) -->
+            <div class="flex flex-col lg:flex-row items-center lg:items-stretch gap-10 md:gap-16">
+                
+                <!-- Lado Esquerdo: Imagem Vertical (Mantendo o layout zig-zag original para o primeiro bloco) -->
+                <div class="w-full lg:w-5/12 flex justify-center lg:justify-end items-center">
+                    <div class="relative w-full max-w-[320px] sm:max-w-sm rounded-[2rem] overflow-hidden shadow-xl aspect-[4/5] border-4 border-terapia-beige-light bg-terapia-beige-dark/20">
+                        <img src="foto-amanda.jpeg" alt="Foto Amanda Honório" class="w-full h-full object-cover">
+                        <!-- Detalhe decorativo sutil -->
+                        <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-terapia-brown-light/20 rounded-full blur-2xl"></div>
+                    </div>
+                </div>
+
+                <!-- Lado Direito: Textos e Credenciais -->
+                <div class="w-full lg:w-7/12 flex flex-col justify-center">
+                    <h3 class="text-2xl sm:text-3xl font-serif text-terapia-brown-dark font-medium mb-5">
+                        Quem é Amanda Honório?
+                    </h3>
+                    
+                    <p class="text-terapia-brown-dark/80 text-base md:text-lg font-light leading-relaxed mb-8">
+                        Sou terapeuta especializada no desenvolvimento humano e na cura de traumas profundos. Meu trabalho combina abordagens integrativas, sistêmicas e corporais para ajudar você a identificar as raízes das suas dores emocionais, padrões repetitivos e bloqueios, promovendo uma transformação real e duradoura.
+                    </p>
+
+                    <!-- Bloco de Especializações -->
+                    <div class="bg-terapia-beige-light/50 rounded-2xl p-6 md:p-8 border border-terapia-brown-light/20 shadow-sm mb-8">
+                        <h4 class="text-lg md:text-xl font-serif text-terapia-brown-dark font-medium mb-5 flex items-center gap-3">
+                            <i class="ph-fill ph-graduation-cap text-terapia-brown text-2xl"></i>
+                            Minhas Especializações & Formações
+                        </h4>
+                        
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3">
+                                <i class="ph-fill ph-check-circle text-terapia-brown-light mt-1 text-xl flex-shrink-0"></i>
+                                <div>
+                                    <strong class="text-terapia-brown-dark block font-medium">Terapeuta de Reprocessamento Generativo (TRG)</strong>
+                                    <span class="text-sm text-terapia-brown-dark/70">Credenciada pelo Conselho Internacional de Terapeutas (CITRG 02.151)</span>
+                                </div>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="ph-fill ph-check-circle text-terapia-brown-light text-xl flex-shrink-0"></i>
+                                <span class="text-terapia-brown-dark font-medium text-sm md:text-base">Terapeuta Sistêmica</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="ph-fill ph-check-circle text-terapia-brown-light text-xl flex-shrink-0"></i>
+                                <span class="text-terapia-brown-dark font-medium text-sm md:text-base">Analista Corporal e Comportamental</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="ph-fill ph-check-circle text-terapia-brown-light mt-1 text-xl flex-shrink-0"></i>
+                                <div>
+                                    <strong class="text-terapia-brown-dark block font-medium">Terapeuta Pré e Perinatal <span class="text-sm font-normal text-terapia-brown-dark/60">(Em formação)</span></strong>
+                                    <span class="text-sm text-terapia-brown-dark/70 block mt-0.5 leading-snug">Foco especializado em traumas intrauterinos, de gestação e de nascimento.</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Diferencial -->
+                    <p class="text-terapia-brown-dark/80 text-base md:text-lg font-light leading-relaxed bg-white/60 p-5 rounded-xl border-l-4 border-terapia-brown shadow-sm">
+                        <strong class="font-medium text-terapia-brown-dark">O diferencial do meu método</strong> é olhar para o ser humano como um todo. Através da união entre a mente (TRG), o corpo (Análise Corporal) e a sua ancestralidade (Terapia Sistêmica), conseguimos acessar inclusive as memórias e traumas mais primitivos — como os do período gestacional — para devolver a você o controle e a leveza da sua própria vida.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Bloco Liana Élida (Agora em segundo) -->
+            <div class="flex flex-col lg:flex-row items-center lg:items-stretch gap-10 md:gap-16 mt-20 md:mt-32">
+                
+                <!-- Lado Esquerdo: Textos e Credenciais -->
+                <div class="w-full lg:w-7/12 flex flex-col justify-center order-2 lg:order-1">
+                    <h3 class="text-2xl sm:text-3xl font-serif text-terapia-brown-dark font-medium mb-5">
+                        Quem é Liana Élida?
+                    </h3>
+                    
+                    <p class="text-terapia-brown-dark/80 text-base md:text-lg font-light leading-relaxed mb-4">
+                        Sou Liana Élida, terapeuta especializada em desenvolvimento humano e saúde emocional. Meu propósito é ajudar pessoas a compreenderem suas dores emocionais, quebrarem padrões que se repetem e desenvolverem uma vida com mais equilíbrio, leveza e consciência.
+                    </p>
+                    
+                    <p class="text-terapia-brown-dark/80 text-base md:text-lg font-light leading-relaxed mb-8">
+                        Meu objetivo é auxiliar você a identificar a raiz do que sente, ressignificar experiências e fortalecer sua construção pessoal para viver uma nova versão de si mesma, mais consciente, segura e alinhada com seus objetivos de vida.
+                    </p>
+
+                    <!-- Bloco de Especializações com destaque -->
+                    <div class="bg-terapia-beige-light/50 rounded-2xl p-6 md:p-8 border border-terapia-brown-light/20 shadow-sm">
+                        <h4 class="text-lg md:text-xl font-serif text-terapia-brown-dark font-medium mb-5 flex items-center gap-3">
+                            <i class="ph-fill ph-graduation-cap text-terapia-brown text-2xl"></i>
+                            Minhas Especializações & Formações
+                        </h4>
+                        
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3">
+                                <i class="ph-fill ph-check-circle text-terapia-brown-light mt-1 text-xl flex-shrink-0"></i>
+                                <div>
+                                    <strong class="text-terapia-brown-dark block font-medium">Terapeuta de Reprocessamento Generativo (TRG)</strong>
+                                    <span class="text-sm text-terapia-brown-dark/70">Credenciada pelo Conselho Internacional de Terapeutas (CITRG 04.155)</span>
+                                </div>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="ph-fill ph-check-circle text-terapia-brown-light text-xl flex-shrink-0"></i>
+                                <span class="text-terapia-brown-dark font-medium text-sm md:text-base">Analista Corporal e Comportamental</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="ph-fill ph-check-circle text-terapia-brown-light mt-1 text-xl flex-shrink-0"></i>
+                                <span class="text-terapia-brown-dark font-medium text-sm md:text-base leading-snug">Atendimento com foco em desenvolvimento emocional, autoconhecimento e transformação pessoal.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Lado Direito: Imagem Vertical -->
+                <div class="w-full lg:w-5/12 flex justify-center lg:justify-start items-center order-1 lg:order-2">
+                    <div class="relative w-full max-w-[320px] sm:max-w-sm rounded-[2rem] overflow-hidden shadow-xl aspect-[4/5] border-4 border-terapia-beige-light bg-terapia-beige-dark/20">
+                        <img src="foto-liana.jpeg" alt="Foto Liana Élida" class="w-full h-full object-cover">
+                        <!-- Detalhe decorativo sutil -->
+                        <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-terapia-brown-light/20 rounded-full blur-2xl"></div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Adicionado ID nosso-espaco -->
+    <section id="nosso-espaco" class="py-16 md:py-24 px-5 sm:px-12 lg:px-24 bg-terapia-brown-dark relative overflow-hidden border-y border-terapia-gold">
+        <!-- Detalhes de fundo sutil -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10">
+             <div class="absolute -top-20 -left-20 w-72 h-72 bg-terapia-brown-light/10 rounded-full blur-3xl"></div>
+             <div class="absolute -bottom-20 -right-20 w-72 h-72 bg-terapia-gold/5 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto">
+            <!-- Título da Seção -->
+            <div class="text-center mb-12 md:mb-16">
+                <span class="text-terapia-gold tracking-widest uppercase text-xs md:text-sm font-semibold mb-3 block">Ambiente Seguro</span>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-serif text-white font-medium leading-tight">
+                    Como funciona o nosso espaço?
+                </h2>
+                <div class="w-16 md:w-24 h-1 bg-terapia-gold/50 mx-auto mt-6 rounded-full"></div>
+            </div>
+
+            <!-- Grid com os 3 parágrafos transformados em cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+                
+                <div class="bg-white/5 backdrop-blur-sm border border-white/10 p-6 md:p-8 rounded-2xl hover:bg-white/10 transition-colors shadow-lg">
+                    <div class="w-12 h-12 md:w-14 md:h-14 bg-terapia-gold/20 rounded-full flex items-center justify-center mb-6">
+                        <i class="ph-fill ph-plant text-2xl md:text-3xl text-terapia-gold"></i>
+                    </div>
+                    <p class="text-white/90 text-base md:text-lg font-light leading-relaxed">
+                        Um espaço acolhedor criado para ajudar você a <strong class="text-white font-medium">fortalecer seu emocional</strong> e aprender ferramentas práticas para lidar melhor com seus sentimentos e desafios do dia a dia.
+                    </p>
+                </div>
+
+                <div class="bg-white/5 backdrop-blur-sm border border-white/10 p-6 md:p-8 rounded-2xl hover:bg-white/10 transition-colors shadow-lg">
+                    <div class="w-12 h-12 md:w-14 md:h-14 bg-terapia-gold/20 rounded-full flex items-center justify-center mb-6">
+                        <i class="ph-fill ph-shield-check text-2xl md:text-3xl text-terapia-gold"></i>
+                    </div>
+                    <p class="text-white/90 text-base md:text-lg font-light leading-relaxed">
+                        Aqui, você <strong class="text-white font-medium">não precisa expor sua história</strong> ou compartilhar questões pessoais se não se sentir confortável. O grupo foi pensado para que cada pessoa participe no seu tempo, de forma leve, segura e respeitosa.
+                    </p>
+                </div>
+
+                <div class="bg-white/5 backdrop-blur-sm border border-white/10 p-6 md:p-8 rounded-2xl hover:bg-white/10 transition-colors shadow-lg">
+                    <div class="w-12 h-12 md:w-14 md:h-14 bg-terapia-gold/20 rounded-full flex items-center justify-center mb-6">
+                        <i class="ph-fill ph-brain text-2xl md:text-3xl text-terapia-gold"></i>
+                    </div>
+                    <p class="text-white/90 text-base md:text-lg font-light leading-relaxed">
+                        Você terá acesso a conteúdos terapêuticos, exercícios emocionais, reflexões e testes para autoconhecimento. Os encontros semanais irão contribuir para seu desenvolvimento, <strong class="text-white font-medium">mesmo que prefira apenas ouvir</strong> e absorver cada aprendizado.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Adicionado ID ferramentas -->
+    <section id="ferramentas" class="py-16 md:py-24 px-5 sm:px-12 lg:px-24 bg-terapia-beige-light/30">
+        <div class="max-w-5xl mx-auto">
+            
+            <!-- Título centralizado -->
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-serif text-terapia-brown-dark font-medium mb-12 md:mb-16 leading-tight text-center">
+                Imagine aprender ferramentas emocionais para:
+            </h2>
+            
+            <!-- Grid com 2 colunas para os 4 tópicos -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8 mb-12 md:mb-16">
+                
+                <div class="flex items-center gap-4 bg-white p-5 md:p-6 rounded-2xl border border-terapia-brown-light/20 shadow-sm transition-all hover:border-terapia-brown-light/50 hover:shadow-md">
+                    <div class="w-12 h-12 rounded-full bg-terapia-beige-DEFAULT text-terapia-brown flex items-center justify-center flex-shrink-0">
+                        <i class="ph-fill ph-star text-xl"></i>
+                    </div>
+                    <p class="text-lg md:text-xl text-terapia-brown-dark font-medium">Se priorizar</p>
+                </div>
+
+                <div class="flex items-center gap-4 bg-white p-5 md:p-6 rounded-2xl border border-terapia-brown-light/20 shadow-sm transition-all hover:border-terapia-brown-light/50 hover:shadow-md">
+                    <div class="w-12 h-12 rounded-full bg-terapia-beige-DEFAULT text-terapia-brown flex items-center justify-center flex-shrink-0">
+                        <i class="ph-fill ph-wind text-xl"></i>
+                    </div>
+                    <p class="text-lg md:text-xl text-terapia-brown-dark font-medium">Ter mais paz</p>
+                </div>
+
+                <div class="flex items-center gap-4 bg-white p-5 md:p-6 rounded-2xl border border-terapia-brown-light/20 shadow-sm transition-all hover:border-terapia-brown-light/50 hover:shadow-md">
+                    <div class="w-12 h-12 rounded-full bg-terapia-beige-DEFAULT text-terapia-brown flex items-center justify-center flex-shrink-0">
+                        <i class="ph-fill ph-feather text-xl"></i>
+                    </div>
+                    <p class="text-lg md:text-xl text-terapia-brown-dark font-medium">Diminuir a culpa</p>
+                </div>
+
+                <div class="flex items-center gap-4 bg-white p-5 md:p-6 rounded-2xl border border-terapia-brown-light/20 shadow-sm transition-all hover:border-terapia-brown-light/50 hover:shadow-md">
+                    <div class="w-12 h-12 rounded-full bg-terapia-beige-DEFAULT text-terapia-brown flex items-center justify-center flex-shrink-0">
+                        <i class="ph-fill ph-heart-half text-xl"></i>
+                    </div>
+                    <p class="text-lg md:text-xl text-terapia-brown-dark font-medium leading-tight">Entender suas emoções e parar de se abandonar</p>
+                </div>
+                
+            </div>
+
+            <!-- Bloco Direção (Linha única) -->
+            <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-center gap-4 md:gap-6 bg-white p-4 md:p-4 md:pr-8 rounded-3xl md:rounded-full border border-terapia-brown-light/30 shadow-md">
+                
+                <div class="flex items-center gap-2 bg-terapia-brown-dark text-white px-6 py-3 rounded-full font-serif font-medium tracking-wide whitespace-nowrap">
+                    <i class="ph-fill ph-compass text-2xl text-terapia-gold"></i>
+                    Direção:
+                </div>
+                
+                <p class="text-base md:text-lg text-terapia-brown-dark font-medium text-center md:text-left">
+                    Agir para ter uma vida <span class="text-terapia-brown-dark font-bold bg-terapia-beige-DEFAULT px-2 py-1 rounded-lg inline-block my-1 md:my-0">mais significativa</span> alcançando seus objetivos.
+                </p>
+                
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Adicionado ID whatsapp -->
+    <footer id="whatsapp" class="py-16 md:py-24 px-5 text-center bg-terapia-beige-light border-t border-terapia-brown-light/20 relative overflow-hidden">
+        
+        <div class="relative z-10 max-w-3xl mx-auto">
+            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-serif font-medium mb-4 md:mb-6 text-terapia-brown-dark">Pronta para dar o primeiro passo?</h2>
+            <p class="text-base md:text-lg text-terapia-brown-dark/70 mb-8 md:mb-10 font-light max-w-xl mx-auto px-2">
+                Clique no botão abaixo, garanta seu lugar no grupo e inicie o seu processo de cura e autoconhecimento.
+            </p>
+            
+            <a href="#whatsapp" class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-[#128C7E] hover:bg-[#075E54] text-white px-8 md:px-10 py-4 md:py-5 rounded-full font-semibold text-lg md:text-xl transform hover:-translate-y-1 transition-transform shadow-xl hover:shadow-2xl">
+                <i class="ph-fill ph-whatsapp-logo text-2xl md:text-3xl"></i>
+                Quero Participar Agora
+            </a>
+            
+            <p class="mt-8 text-xs md:text-sm text-terapia-brown-dark/50 font-light px-4">Vagas limitadas para mantermos a qualidade do acolhimento.</p>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante do WhatsApp (Preparado para sua imagem) -->
+    <a href="https://wa.me/5521923677013" target="_blank" rel="noopener noreferrer" 
+       class="fixed bottom-6 right-6 md:bottom-8 md:right-8 z-50 transform hover:-translate-y-1 transition-all duration-300 hover:scale-110 animate-fade-in group">
+        
+        <!-- Tooltip (Dica ao passar o mouse) -->
+        <span class="absolute right-full mr-4 bg-white text-terapia-brown-dark font-medium text-sm py-1.5 px-3 rounded-xl shadow-md whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none border border-terapia-brown-light/20">
+            Fale conosco
+            <div class="absolute top-1/2 -right-1.5 w-3 h-3 bg-white transform -translate-y-1/2 rotate-45 border-t border-r border-terapia-brown-light/20"></div>
+        </span>
+
+        <!-- Imagem do botão buscando o arquivo local (CORRIGIDO PARA WEBP) -->
+        <img src="botao-whats.webp" alt="Falar no WhatsApp" class="w-16 h-16 md:w-[72px] md:h-[72px] object-contain drop-shadow-[0_4px_12px_rgba(0,0,0,0.15)]">
+    </a>
+
+</body>
+</html>
